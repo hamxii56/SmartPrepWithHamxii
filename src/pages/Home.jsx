@@ -25,7 +25,7 @@ export default function Home() {
             <Sparkles size={16} /> AI Powered Study Companion
           </span>
           <h1 className="text-5xl md:text-6xl font-extrabold text-gray-800">
-            𝑺𝒎𝒂𝒓𝒕𝑷𝒓𝒆𝒑<span className="text-blue-600">𝑾𝒊𝒕𝒉𝑯𝒂𝒎𝒙𝒊𝒊</span> 🔥
+            𝑺𝒎𝒂𝒓𝒕𝑷𝒓𝒆𝒑🔥
           </h1>
           <p className="text-xl text-gray-600 mt-4 max-w-2xl mx-auto">
             Type any topic → get a 20-question AI quiz with explanations, or a quick

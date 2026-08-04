@@ -73,7 +73,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center gap-2 group">
             <BookOpen className="text-blue-600 transition-transform duration-300 group-hover:rotate-6" size={28} />
             <span className="text-xl font-bold text-gray-800">
-            亗 𝐒𝐦𝐚𝐫𝐭𝐏𝐫𝐞𝐩 亗<span className="text-blue-600">亗 𝐖𝐢𝐭𝐡𝐇𝐚𝐦𝐱𝐢𝐢 亗</span>
+            𝐒𝐦𝐚𝐫𝐭𝐏𝐫𝐞𝐩 <span className="text-blue-600">𝐖𝐢𝐭𝐡𝐇𝐚𝐦𝐱𝐢𝐢</span>
             </span>
           </Link>
 
