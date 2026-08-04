@@ -1,0 +1,273 @@
+/* ===========================
+   FADE ANIMATIONS
+=========================== */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.animate-up {
+    animation: fadeUp .8s ease forwards;
+}
+
+.animate-left {
+    animation: fadeLeft .8s ease forwards;
+}
+
+.animate-right {
+    animation: fadeRight .8s ease forwards;
+}
+
+.animate-zoom {
+    animation: zoomIn .8s ease forwards;
+}
+
+
+/* ===========================
+ FLOAT
+=========================== */
+
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.animate-float {
+    animation: float 5s ease-in-out infinite;
+}
+
+
+/* ===========================
+  GLOW
+=========================== */
+
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 5px #2563eb;
+    }
+    50% {
+        box-shadow: 0 0 25px #3b82f6;
+    }
+    100% {
+        box-shadow: 0 0 5px #2563eb;
+    }
+}
+
+.btn-glow:hover {
+    animation: glow 1.5s infinite;
+}
+
+
+/* ===========================
+ BUTTON SHINE
+=========================== */
+
+.shine-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.shine-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient( 90deg, transparent, rgba(255, 255, 255, .5), transparent);
+    transition: .8s;
+}
+
+.shine-btn:hover::before {
+    left: 100%;
+}
+
+
+/* ===========================
+ CARD HOVER
+=========================== */
+
+.card-hover {
+    transition: .4s;
+}
+
+.card-hover:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(37, 99, 235, .35);
+}
+
+
+/* ===========================
+ IMAGE
+=========================== */
+
+.image-hover {
+    overflow: hidden;
+}
+
+.image-hover img {
+    transition: .6s;
+}
+
+.image-hover:hover img {
+    transform: scale(1.1);
+}
+
+
+/* ===========================
+ PULSE
+=========================== */
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.animate-pulse {
+    animation: pulse 2s infinite;
+}
+
+
+/* ===========================
+ ROTATE
+=========================== */
+
+@keyframes rotate {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-rotate {
+    animation: rotate 15s linear infinite;
+}
+
+
+/* ===========================
+ TEXT GRADIENT
+=========================== */
+
+.gradient-text {
+    background: linear-gradient( 90deg, #2563eb, #60a5fa, #2563eb);
+    background-size: 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 5s linear infinite;
+}
+
+@keyframes gradientMove {
+    100% {
+        background-position: 300%;
+    }
+}
+
+
+/* ===========================
+ BACKGROUND BLOBS
+=========================== */
+
+@keyframes blob {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    33% {
+        transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+        transform: translate(-20px, 20px) scale(.9);
+    }
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+.blob {
+    animation: blob 10s infinite;
+}
+
+
+/* ===========================
+ BOUNCE
+=========================== */
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.animate-bounce {
+    animation: bounce 2s infinite;
+}
+
+
+/* ===========================
+ SCROLL REVEAL
+=========================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: .8s;
+}
+
+.reveal.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
